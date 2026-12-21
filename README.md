@@ -3,7 +3,7 @@
 Poster from my summer 2026 RF engineering internship at Lawrence Livermore
 National Laboratory (HiPER Lab). Release number: **LLNL-POST-2023325**.
 
-**Authors:** Nicholas Carrano, John Lancaster (Mentor), Jacob Morentz, Simon Schoennauer
+**Authors:** Nicholas Carrano, John Lancaster, PhD (Mentor), Jacob Morentz, Simon Schoennauer
 
 [**View the poster (PDF)**](LLNL-POST-2023325_FPGA_AWG_Poster.pdf)
 
